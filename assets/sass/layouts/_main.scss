@@ -1,0 +1,42 @@
+// Main
+#main {
+  // Hostings
+  #hostings {
+    padding: 80px 0;
+    .hosting {
+      padding: 100px 20px;
+    }
+  }
+  //   Register
+  #register {
+    padding: 200px 0;
+    background-image: url("../images/hero_bg_3.jpg.webp");
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  // Choose
+  #choose {
+    padding: 70px 0;
+    .choose {
+      transition: background-color 0.8s;
+      cursor: pointer;
+      &:hover {
+        color: #fff !important;
+        background-color: #198754;
+        i {
+          color: #fff !important;
+        }
+        p {
+          color: #fff !important;
+        }
+      }
+    }
+  }
+  // Testimonial
+  #testimonial {
+    margin: 100px 0;
+    img {
+      width: 100px;
+    }
+  }
+}

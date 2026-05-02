@@ -1,0 +1,48 @@
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+#header {
+  background-image: url("../images/hero_bg_1.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 300px 0;
+}
+
+#main #hostings {
+  padding: 80px 0;
+}
+#main #hostings .hosting {
+  padding: 100px 20px;
+}
+#main #register {
+  padding: 200px 0;
+  background-image: url("../images/hero_bg_3.jpg.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+#main #choose {
+  padding: 70px 0;
+}
+#main #choose .choose {
+  transition: background-color 0.8s;
+  cursor: pointer;
+}
+#main #choose .choose:hover {
+  color: #fff !important;
+  background-color: #198754;
+}
+#main #choose .choose:hover i {
+  color: #fff !important;
+}
+#main #choose .choose:hover p {
+  color: #fff !important;
+}
+#main #testimonial {
+  margin: 100px 0;
+}
+#main #testimonial img {
+  width: 100px;
+}
+
+/*# sourceMappingURL=style.css.map */
